@@ -3,7 +3,7 @@
 
 package:
   name: r-codemetar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e05c5017abd63c5181d1e5571cd72b2e00155fac48c213a935d1bc304910ffff
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
